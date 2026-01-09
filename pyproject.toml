@@ -1,0 +1,16 @@
+[project]
+name = "ai-satellite-land-cover-environmental-monitoring"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.128.0",
+    "pillow>=12.0.0",
+    "python-multipart>=0.0.21",
+    "torch>=2.4.1",
+    "torch-directml>=0.2.5.dev240914",
+    "torchaudio>=2.4.1",
+    "torchvision>=0.19.1",
+    "uvicorn>=0.40.0",
+]
